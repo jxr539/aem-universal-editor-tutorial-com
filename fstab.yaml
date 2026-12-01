@@ -1,6 +1,6 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xcom/main"
+    url: "https://author-p233544-e2377432.adobeaemcloud.com/bin/franklin.delivery/jxr539/aem-universal-editor-tutorial-com/main"
     type: "markup"
     suffix: ".html"
   
